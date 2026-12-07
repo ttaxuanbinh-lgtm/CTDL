@@ -19,7 +19,7 @@ int main() {
 	int n;
 	cout << "Nhap n can tinh s = 1 + 1/2 + ... + 1/n: ";
 	cin >> n;
-	deQuy(n, 1);
-	cout << "Tong s = 1 + 1/2 + ... + 1/n la: " << deQuy1(n, 1);
-	return 0;
-}
+//	deQuy(n, 1);
+//	cout << "Tong s = 1 + 1/2 + ... + 1/n la: " << deQuy1(n, 1);
+//	return 0;
+//}
